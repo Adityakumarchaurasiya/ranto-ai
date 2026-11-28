@@ -1,0 +1,9 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { @apply font-body text-slate2 bg-white antialiased; }
+h1,h2,h3,h4 { @apply font-head text-ink; }
+:focus-visible { outline: 2px solid #FF6B00; outline-offset: 2px; }
+.circuit { background-image: linear-gradient(#E2E8F0 1px, transparent 1px), linear-gradient(90deg, #E2E8F0 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: radial-gradient(ellipse at 70% 30%, #000 10%, transparent 70%); mask-image: radial-gradient(ellipse at 70% 30%, #000 10%, transparent 70%); opacity:.7 }
+@keyframes flow { to { stroke-dashoffset: -24 } }
+.flow { stroke-dasharray: 6 6; animation: flow 1s linear infinite }
+@media (prefers-reduced-motion: reduce) { .flow { animation: none } html { scroll-behavior: auto } }
